@@ -14,8 +14,8 @@
   * `Zuñiga Muñiz Juan Fernando - Rol: Backend`
 * **Grupo y Turno:** `5sE`
 * **Profesor(a):** `Dunia Luna Martínez`
-* **Enlace al Repositorio en GitHub:** `[COMPLETAR AQUÍ: https://github.com/TU-USUARIO/no-mas-bullying]`
-* **Enlace al Sitio Web Publicado:** `[COMPLETAR AQUÍ: https://TU-SITIO.infinityfreeapp.com]`
+* **Enlace al Repositorio en GitHub:** `https://github.com/Ascencio09/no_mas_bullying`
+* **Enlace al Sitio Web Publicado:** `https://nomasbullying49.infy.click/index.php`
 
 ---
 
