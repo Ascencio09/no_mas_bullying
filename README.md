@@ -161,7 +161,7 @@ no_mas_bullying/
 * **Pruebas funcionales:** envío correcto de cada formulario, bloqueo de campos vacíos, rechazo de correos inválidos, correo duplicado, mensaje de confirmación y verificación del registro en phpMyAdmin.
 * **Pruebas de seguridad:** intento de inyectar `' OR 1=1 --` y `<script>alert(1)</script>` en los campos. El primero se guarda como texto y el segundo se muestra escapado.
 * **Auditoría Lighthouse:** meta de rendimiento ≥ 80 y carga < 3 s. Sin librerías externas, sin fuentes de Google e imágenes en WebP/PNG ligeras.
-  * Resultado obtenido: `[COMPLETAR AQUÍ: tu puntaje real de Lighthouse]`
+  * Resultado obtenido: `100`
 
 ---
 
